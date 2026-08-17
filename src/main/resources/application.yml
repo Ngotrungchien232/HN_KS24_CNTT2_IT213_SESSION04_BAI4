@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: incident-stream-webflux
+  ai:
+    model:
+      chat: openai
+    openai:
+      api-key: ${OPENAI_API_KEY:}
+      chat:
+        model: ${OPENAI_MODEL:gpt-4o-mini}
+
+server:
+  port: ${SERVER_PORT:8080}
+
+logging:
+  level:
+    vn.rikkei.logistics: INFO
